@@ -7,7 +7,7 @@ BrewShift is an open-source controller board that sits inside a Sage/Breville Ba
 Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 
 <p align="center">
-  <img src="images/brewshift-v1-hero.jpg" width="760" alt="The BrewShift V1.0 controller board">
+  <img src="images/brewshift-v1-countertop.jpg" width="760" alt="The BrewShift V1.0 controller board">
 </p>
 
 **Table of Contents**
@@ -48,7 +48,11 @@ The BrewShift V1.0 controller boards were made and assembled by PCBWay. <!-- TOD
 Sponsors like this are what let a one-person project go from a breadboard to a real board. Please [check them out](https://www.pcbway.com) and consider them for your next project!
 
 ## Hardware
-<!-- TODO: photo of the bare V1.0 board (top) and one of it fitted in the machine -->
+<p align="center">
+  <img src="images/brewshift-v1-hero.jpg" width="640" alt="BrewShift V1.0, top view">
+</p>
+
+<!-- TODO: photo of the board fitted in the machine -->
 
 ### Controller board V1.0
 | Block | Part |

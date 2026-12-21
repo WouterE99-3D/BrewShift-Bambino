@@ -35,6 +35,10 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 - **Fully reversible.** Plug-in harnesses on the Bambino's existing connectors. No cut wires and no soldering on the machine.
 
 ## Project Sponsor
+<p align="center">
+  <a href="https://www.pcbway.com"><img src="images/pcbway-logo.png" width="320" alt="PCBWay"></a>
+</p>
+
 **BrewShift V1.0 is sponsored by [PCBWay](https://www.pcbway.com)!** A huge thank you to them for making this version possible.
 
 If you build electronics, you probably know the name. PCBWay makes circuit boards, and also offers SMT assembly, CNC machining, 3D printing, sheet metal and injection molding, so every part of a hobby project can come from one place.

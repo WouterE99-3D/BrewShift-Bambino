@@ -6,9 +6,8 @@ BrewShift is an open-source controller board that sits inside a Sage/Breville Ba
 
 Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 
-<!-- TODO: hero photo of the V1.0 board -->
 <p align="center">
-  <img src="images/v1-pcbway-closeup.jpg" width="420" alt="Close-up of the BrewShift V1.0 board, made by PCBWay">
+  <img src="images/brewshift-v1-hero.jpg" width="760" alt="The BrewShift V1.0 controller board">
 </p>
 
 **Table of Contents**
@@ -41,6 +40,10 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 If you build electronics, you probably know the name. PCBWay makes circuit boards, and also offers SMT assembly, CNC machining, 3D printing, sheet metal and injection molding, so every part of a hobby project can come from one place.
 
 The BrewShift V1.0 controller boards were made and assembled by PCBWay. <!-- TODO Wouter: one or two sentences in your own words about the order: board quality, how their engineers checked the BOM and placement with you, photos they sent, turnaround. -->
+
+<p align="center">
+  <img src="images/v1-pcbway-closeup.jpg" width="360" alt="Close-up of the PCBWay-made V1.0 board">
+</p>
 
 Sponsors like this are what let a one-person project go from a breadboard to a real board. Please [check them out](https://www.pcbway.com) and consider them for your next project!
 

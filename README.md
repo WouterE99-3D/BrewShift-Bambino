@@ -46,16 +46,12 @@ If you build electronics, you probably know the name. PCBWay makes circuit board
 The BrewShift V1.0 controller boards were made and assembled by PCBWay. <!-- TODO Wouter: one or two sentences in your own words about the order: board quality, how their engineers checked the BOM and placement with you, photos they sent, turnaround. -->
 
 <p align="center">
-  <img src="images/v1-pcbway-closeup.jpg" width="360" alt="Close-up of the PCBWay-made V1.0 board">
+  <img src="images/brewshift-v1-hero.jpg" width="640" alt="BrewShift V1.0, top view">
 </p>
 
 Sponsors like this are what let a one-person project go from a breadboard to a real board. Please [check them out](https://www.pcbway.com) and consider them for your next project!
 
 ## Hardware
-<p align="center">
-  <img src="images/brewshift-v1-hero.jpg" width="640" alt="BrewShift V1.0, top view">
-</p>
-
 <!-- TODO: photo of the board fitted in the machine -->
 
 ### Controller board V1.0

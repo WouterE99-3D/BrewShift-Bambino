@@ -95,7 +95,7 @@ The phone app is served by the board itself, so there is nothing to install and 
   <img src="images/app-ipad-iphone-2.jpg" width="760" alt="Shot result with dial-in advice on an iPad Air, and a live shot on an iPhone 17 Pro in landscape">
 </p>
 
-*Real app screens with simulated shot data, shown on an iPad Air 11" and an iPhone 17 Pro.*
+*Real app and screen UI with simulated shot data, shown on an iPad Air 11", an iPhone 17 Pro and the 1.75" round AMOLED touchscreen.*
 
 ## Kits
 **BrewShift V1.0 kits are coming soon.** Sign up at [getbrewshift.com](https://getbrewshift.com) to hear first when they're available.

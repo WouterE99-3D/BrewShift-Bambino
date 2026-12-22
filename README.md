@@ -70,20 +70,32 @@ Sponsors like this are what let a one-person project go from a breadboard to a r
 ### How it connects to the machine
 BrewShift sits between the Bambino's own cables and its main board: the button panel cable, the flow meter cable and the NTC cable each plug into BrewShift, and BrewShift passes them on. The Bambino keeps doing all mains switching, heating and safety itself. BrewShift only reads sensors and "presses" a button.
 
-### Supported scale
-**Timemore Dot.** Close the Timemore app before pairing, because the scale allows one connection at a time. More scales are planned.
+### Supported scales
+BrewShift talks to your scale over Bluetooth. New scales are a firmware update, so every scale below that is "coming" will also work on V1.0 boards.
+
+| Scale | Status | Notes |
+|---|---|---|
+| Timemore Dot | ✅ Supported | Close the Timemore app before pairing: the scale allows one connection at a time. |
+| Other Timemore Bluetooth scales (Black Mirror Basic 2, Nano) | 🧪 Likely next | Probably the same protocol as the Dot. Not tested yet. |
+| Acaia Lunar, Pearl S | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
+| Felicita Arc | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
+| Bookoo Themis Mini / Ultra | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
+| Decent Scale | 🔜 Coming next | Decent publishes its scale protocol. |
+| Varia AKU, Eureka Precisa, Hiroia Jimmy | 💭 Wish list | Popular scales we'd like to support. Their protocols still need work. |
+
+Using a scale that isn't listed? Open an issue and tell us which one.
 
 ## The app
 The phone app is served by the board itself, so there is nothing to install and no cloud account. Join the board's WiFi once, then open `brewshift.local` on your phone and add it to your home screen.
 
-<!-- TODO: replace with real phone screenshots from V1.0 -->
 <p align="center">
-  <img src="images/app-home.png" width="240" alt="Home screen">
-  <img src="images/app-result.png" width="240" alt="Shot result with dial-in advice">
+  <img src="images/app-ipad-iphone-1.jpg" width="760" alt="BrewShift app on an iPad Air during a live shot, and the home screen on an iPhone 17 Pro">
 </p>
 <p align="center">
-  <img src="images/app-brewing.png" width="720" alt="Live shot graph">
+  <img src="images/app-ipad-iphone-2.jpg" width="760" alt="Shot result with dial-in advice on an iPad Air, and a live shot on an iPhone 17 Pro in landscape">
 </p>
+
+*Real app screens with simulated shot data, shown on an iPad Air 11" and an iPhone 17 Pro.*
 
 ## Kits
 **BrewShift V1.0 kits are coming soon.** Sign up at [getbrewshift.com](https://getbrewshift.com) to hear first when they're available.

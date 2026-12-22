@@ -23,7 +23,6 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 ## What V1.0 does
 - **Brew by weight with automatic stop.** Set a target yield and BrewShift ends the shot for you, by pressing the machine's own One Cup button through an optocoupler.
 - **Learns the drip.** After every shot it measures how much still drips into the cup and stops a little earlier next time, per recipe.
-- **Ignores cup bumps.** Moving the cup mid-shot doesn't confuse the stop.
 - **Auto tare** when the shot starts, plus manual tare from the phone or the screen.
 - **App control.** Start, stop and purge from your phone, with a live shot graph and shot history.
 - **Recipes.** Dose, yield and a starting grind setting per recipe, stored on the board.
@@ -99,23 +98,12 @@ The phone app is served by the board itself, so there is nothing to install and 
 
 ## Kits
 **BrewShift V1.0 kits are coming soon.** Sign up at [getbrewshift.com](https://getbrewshift.com) to hear first when they're available.
-
-Until then, everything you need to build your own is in this repository.
 <!-- TODO: link hardware/ (gerbers, BOM, schematic PDF) and firmware/ once they're added -->
 
 ## Safety
-**Read this before you open your machine.**
-
-- **The inside of an espresso machine is dangerous.** The Bambino runs on mains voltage (230 V or 120 V) and has a 1500 W heater, boiling water and pressurised steam. Mains voltage can kill.
-- **Always unplug the machine from the wall** before you open it, and let it cool down. Switching it off is not enough.
-- **BrewShift itself is low-voltage.** The board runs on 12 V from the machine and never touches mains. You do work right next to mains parts when you fit it.
-- **Don't change anything on the mains side** of the machine. BrewShift doesn't need it.
-- **Close the machine completely** before you plug it back in, with every cover and screw in place. Never run it open.
-- **Route the cables away** from the heater, the steam path and sharp edges, and check that nothing gets pinched when you close the case.
-- **Never leave a modified machine running unattended** while you're still testing it.
-- **Opening your machine voids its warranty.** BrewShift is an independent hobby project. You build, fit and use it at your own risk.
-
-If you're not comfortable working inside a mains appliance, wait for the kits or ask someone qualified to help.
+- **Always unplug your machine from the wall** before you open it, and let it cool down. Switching it off is not enough. The inside of an espresso machine has mains voltage, boiling water and pressurised steam.
+- **Be careful whenever you open a machine**, and close it completely before you plug it back in.
+- **Trying something of your own is at your own risk.** BrewShift is an independent hobby project. You build, fit and use it at your own risk.
 
 ## Coming next: V2.0
 V2.0 is a separate, new hardware revision. It is still in design and is **not** part of the V1.0 release or the sponsorship above.

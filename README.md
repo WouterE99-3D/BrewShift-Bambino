@@ -2,7 +2,7 @@
 
 **Brew-by-weight, app control and recipes for the Sage / Breville Bambino.**
 
-BrewShift is an open-source controller board that sits inside a Sage/Breville Bambino and makes an entry-level espresso machine behave like a far more expensive one. It pairs with a Bluetooth scale, stops the shot at the exact weight you want, and lets you run the machine and your recipes from your phone or an optional round touchscreen. The machine's own mains electronics are never cut or replaced: BrewShift only talks to the low-voltage signals, and the Bambino works as stock when you unplug it.
+BrewShift is a controller board that sits inside a Sage/Breville Bambino and adds features you'd normally only find on far more expensive machines. It pairs with a Bluetooth scale, stops the shot at the exact weight you want, and lets you run the machine and your recipes from your phone or an optional round touchscreen. The machine's own mains electronics are never cut or replaced: BrewShift only talks to the low-voltage signals, and the Bambino works as stock when you unplug it.
 
 Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 
@@ -10,7 +10,7 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
   <img src="images/brewshift-v1-countertop.jpg" width="760" alt="The BrewShift V1.0 controller board">
 </p>
 
-**Table of Contents**
+**Contents**
 1. [What V1.0 does](#what-v10-does)
 2. [Project Sponsor](#project-sponsor)
 3. [Hardware](#hardware)
@@ -18,20 +18,23 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 5. [Kits](#kits)
 6. [Safety](#safety)
 7. [Coming next: V2.0](#coming-next-v20)
-8. [Credits and license](#credits-and-license)
+8. [Credits and licence](#credits-and-licence)
 
 ## What V1.0 does
-- **Brew by weight with automatic stop.** Set a target yield and BrewShift ends the shot for you, by pressing the machine's own One Cup button through an optocoupler.
-- **Learns the drip.** After every shot it measures how much still drips into the cup and stops a little earlier next time, per recipe.
-- **Auto tare** when the shot starts, plus manual tare from the phone or the screen.
-- **App control.** Start, stop and purge from your phone, with a live shot graph and shot history.
+- **Fully reversible.** Plug-in harnesses on the Bambino's existing connectors. No cut wires and no soldering on the machine.
+- **Quick first setup.** Set up WiFi, pick your grinder and choose Simple or Dial-in mode.
+- **App control.** Start, stop and flush from your phone, with a live shot graph and shot history.
+- **Round touchscreen** (optional): a Waveshare 1.75" AMOLED on the machine, with its own WiFi setup and an idle lock screen.
+- **Machine status.** Off, warming up, ready, steaming or cooling down, read from the machine's temperature sensor.
+- **Flush after steaming.** BrewShift notices when you have steamed and prompts a flush to bring the machine back down to brewing temperature.
 - **Recipes.** Dose, yield and a starting grind setting per recipe, stored on the board.
-- **Long shots.** Go past the Bambino's own shot length and brew to any weight.
 - **Guided brew and dial-in coach.** Grind, dose, cup, brew, then a result with advice for your next shot.
-- **Round touchscreen** (optional): a Waveshare 1.75" AMOLED as an on-machine terminal.
+- **Auto tare** when the shot starts, plus manual tare from the phone or the screen.
+- **Brew by weight with automatic stop.** Set a target yield and BrewShift ends the shot for you, by pressing the machine's own One Cup button through an optocoupler.
+- **Long shots.** Go past the Bambino's own shot length and brew to any weight.
+- **Learns the drip.** After every shot it measures how much still drips into the cup and stops a little earlier next time, per recipe.
 - **Flow and temperature readouts.** V1.0 reads the Bambino's own flow meter and temperature sensor and shows them live. These are early readings and are not calibrated yet.
 - **In the works: filter-style coffee shots.**
-- **Fully reversible.** Plug-in harnesses on the Bambino's existing connectors. No cut wires and no soldering on the machine.
 
 ## Project Sponsor
 <p align="center">
@@ -40,7 +43,7 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 
 **BrewShift V1.0 is sponsored by [PCBWay](https://www.pcbway.com)!** A huge thank you to them for making this version possible.
 
-If you build electronics, you probably know the name. PCBWay makes circuit boards, and also offers SMT assembly, CNC machining, 3D printing, sheet metal and injection molding, so every part of a hobby project can come from one place.
+If you build electronics, you probably know the name. PCBWay makes circuit boards, and also offers SMT assembly, CNC machining, 3D printing, sheet metal and injection moulding, so every part of a hobby project can come from one place.
 
 The BrewShift V1.0 controller boards were made and assembled by PCBWay. <!-- TODO Wouter: one or two sentences in your own words about the order: board quality, how their engineers checked the BOM and placement with you, photos they sent, turnaround. -->
 
@@ -70,28 +73,28 @@ Sponsors like this are what let a one-person project go from a breadboard to a r
 BrewShift sits between the Bambino's own cables and its main board: the button panel cable, the flow meter cable and the NTC cable each plug into BrewShift, and BrewShift passes them on. The Bambino keeps doing all mains switching, heating and safety itself. BrewShift only reads sensors and "presses" a button.
 
 ### Supported scales
-BrewShift talks to your scale over Bluetooth. New scales are a firmware update, so every scale below that is "coming" will also work on V1.0 boards.
+BrewShift talks to your scale over Bluetooth. New scales are a firmware update, so every scale below that is "coming" will also work on V1.0 boards. For most of them the Bluetooth protocol is already known from open-source projects.
 
 | Scale | Status | Notes |
 |---|---|---|
 | Timemore Dot | ✅ Supported | Close the Timemore app before pairing: the scale allows one connection at a time. |
 | Other Timemore Bluetooth scales (Black Mirror Basic 2, Nano) | 🧪 Likely next | Probably the same protocol as the Dot. Not tested yet. |
-| Acaia Lunar, Pearl S | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
-| Felicita Arc | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
-| Bookoo Themis Mini / Ultra | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
+| Acaia Lunar, Pearl S | 🔜 Coming next | |
+| Felicita Arc | 🔜 Coming next | |
+| Bookoo Themis Mini / Ultra | 🔜 Coming next | |
 | Decent Scale | 🔜 Coming next | Decent publishes its [Bluetooth API](https://decentespresso.com/decentscale_api). |
 | Varia AKU, Eureka Precisa, Hiroia Jimmy | 💭 Wish list | Popular scales we'd like to support. Their protocols still need work. |
 
 Using a scale that isn't listed? Open an issue and tell us which one.
 
 ## The app
-The phone app is served by the board itself, so there is nothing to install and no cloud account. Join the board's WiFi once, then open `brewshift.local` on your phone and add it to your home screen.
+The phone app is served by the board itself, so there is nothing to install and no cloud account. Set up WiFi, open `brewshift.local` on your phone and go. Add it to your home screen for one-tap access.
 
 <p align="center">
-  <img src="images/app-ipad-iphone-1.jpg" width="760" alt="BrewShift app on an iPad Air during a live shot, and the home screen on an iPhone 17 Pro">
+  <img src="images/app-ipad-iphone-1.jpg" width="760" alt="BrewShift app on an iPad Air during a live shot, the home screen on an iPhone 17 Pro, and the round touchscreen ready to brew">
 </p>
 <p align="center">
-  <img src="images/app-ipad-iphone-2.jpg" width="760" alt="Shot result with dial-in advice on an iPad Air, and a live shot on an iPhone 17 Pro in landscape">
+  <img src="images/app-ipad-iphone-2.jpg" width="760" alt="Shot result with dial-in advice on an iPad Air, a live shot on an iPhone 17 Pro in landscape, and the same shot on the round touchscreen">
 </p>
 
 *Real app and screen UI with simulated shot data, shown on an iPad Air 11", an iPhone 17 Pro and the 1.75" round AMOLED touchscreen.*
@@ -114,7 +117,7 @@ Planned improvements:
 - Per-recipe brew temperature, through a temperature-offset network on the NTC line
 - A protected, keyed pump-module header that detects the module
 - A better flow input and an optional pressure-sensor input
-- A 4-layer board with a cleaner layout
+- A cleaner layout
 
 Planned add-on modules:
 - **Pump dimmer module**: pre-infusion, pressure-style ramps and flow profiles, with a fail-safe relay that falls back to stock behaviour
@@ -122,9 +125,9 @@ Planned add-on modules:
 
 Follow along at [getbrewshift.com](https://getbrewshift.com).
 
-## Credits and license
+## Credits and licence
 - Bambino reverse engineering (schematic, board photos, datasheets): [techdregs/Breville_Bambino_Data](https://github.com/techdregs/Breville_Bambino_Data). This project would have been much harder without it.
 - V1.0 boards made by [PCBWay](https://www.pcbway.com).
-- License: <!-- TODO Wouter: pick licenses, e.g. CERN-OHL-S-2.0 for the hardware and MIT for the firmware -->
+- Licence: all rights reserved for now. Want to build or sell BrewShift? Get in touch through [getbrewshift.com](https://getbrewshift.com).
 
 BrewShift is an independent project. It is not affiliated with or endorsed by Breville or Sage Appliances. Bambino is a trademark of its owner.

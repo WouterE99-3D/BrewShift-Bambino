@@ -80,7 +80,7 @@ BrewShift talks to your scale over Bluetooth. New scales are a firmware update, 
 | Acaia Lunar, Pearl S | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
 | Felicita Arc | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
 | Bookoo Themis Mini / Ultra | 🔜 Coming next | Bluetooth protocol is already known from open-source projects. |
-| Decent Scale | 🔜 Coming next | Decent publishes its scale protocol. |
+| Decent Scale | 🔜 Coming next | Decent publishes its [Bluetooth API](https://decentespresso.com/decentscale_api). |
 | Varia AKU, Eureka Precisa, Hiroia Jimmy | 💭 Wish list | Popular scales we'd like to support. Their protocols still need work. |
 
 Using a scale that isn't listed? Open an issue and tell us which one.

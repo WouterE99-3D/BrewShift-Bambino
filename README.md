@@ -131,7 +131,6 @@ Planned improvements:
 Planned add-on modules:
 - **Pump dimmer module**: pre-infusion, pressure-style ramps and flow profiles, with a fail-safe relay that falls back to stock behaviour
 - **Estimated pressure** in the app, based on pump power and flow
-- **More Bluetooth scales**: Acaia, Felicita and Bookoo
 
 Follow along at [getbrewshift.com](https://getbrewshift.com).
 

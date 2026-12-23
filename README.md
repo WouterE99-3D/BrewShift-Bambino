@@ -45,16 +45,17 @@ Website and kit sign-up: [getbrewshift.com](https://getbrewshift.com)
 
 If you build electronics, you probably know the name. PCBWay makes circuit boards, and also offers SMT assembly, CNC machining, 3D printing, sheet metal and injection moulding, so every part of a hobby project can come from one place.
 
-The BrewShift V1.0 controller boards were made and assembled by PCBWay. <!-- TODO Wouter: one or two sentences in your own words about the order: board quality, how their engineers checked the BOM and placement with you, photos they sent, turnaround. -->
+The BrewShift V1.0 controller boards were made and assembled by PCBWay, and working with them was great. You always get a reply within a day, the people you talk to know what they're talking about, and they're more than happy to help. Before shipping, they checked the final position of some of the components with me to make sure everything was right.
+
+The boards arrived well packed, and the assembly quality is excellent. You notice that they know what they're doing, both in the communication and in the finished product. I'm really glad to have a sponsor like this behind the project.
 
 <p align="center">
   <img src="images/brewshift-v1-hero.jpg" width="640" alt="BrewShift V1.0, top view">
 </p>
 
-Sponsors like this are what let a one-person project go from a breadboard to a real board. Please [check them out](https://www.pcbway.com) and consider them for your next project!
+Support like this is what lets a one-person project go from a breadboard to a real board. Please [check them out](https://www.pcbway.com) and consider them for your next project!
 
 ## Hardware
-<!-- TODO: photo of the board fitted in the machine -->
 
 ### Controller board V1.0
 | Block | Part |
@@ -101,7 +102,6 @@ The phone app is served by the board itself, so there is nothing to install and 
 
 ## Kits
 **BrewShift V1.0 kits are coming soon.** Sign up at [getbrewshift.com](https://getbrewshift.com) to hear first when they're available.
-<!-- TODO: link hardware/ (gerbers, BOM, schematic PDF) and firmware/ once they're added -->
 
 ## Safety
 - **Always unplug your machine from the wall** before you open it, and let it cool down. Switching it off is not enough. The inside of an espresso machine has mains voltage, boiling water and pressurised steam.
